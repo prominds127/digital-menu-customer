@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b70">
+  <title>Digital Menu</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>DIGITAL MENU</h1>
+    <p id="restaurantName">Loading restaurant...</p>
+  </header>
+
+  <main class="container">
+    <div id="status" class="status">
+      Loading restaurant menu. Please wait...
+    </div>
+
+    <section id="menuSection" hidden>
+      <h2>Our Menu</h2>
+      <div id="menuItems"></div>
+    </section>
+
+    <section id="orderSection" hidden>
+      <h2>Your Order</h2>
+      <div id="cart"></div>
+      <button id="submitOrder">PLACE ORDER</button>
+    </section>
+  </main>
+
+  <footer>
+    Powered by Digital Menu
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
